@@ -4,7 +4,7 @@ A downloadable agent that reviews a MoSCoW-prioritized list (Must have, Should h
 
 > **Use it in 30 seconds:** download [`agent/moscow-checker.md`](agent/moscow-checker.md), paste it into Claude, ChatGPT, Gemini or a local model as the system prompt (or the first message), then paste your prioritized list.
 
-Companion to [user-story-invest-checker](https://github.com/MatthewClarkio/user-story-invest-checker), built on the same blueprint.
+Part of a series built on the same blueprint: [user-story-invest-checker](https://github.com/MatthewClarkio/user-story-invest-checker) · [wsjf-prioritization-agents](https://github.com/MatthewClarkio/wsjf-prioritization-agents)
 
 ---
 
